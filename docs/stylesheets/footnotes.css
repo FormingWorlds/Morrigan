@@ -21,3 +21,15 @@
 .md-typeset .footnote > ol > li { position: relative; padding-right: 0.8rem; }
 .md-typeset .footnote-backref { position: absolute; }
 .md-typeset .footnote-backref ~ .footnote-backref { display: none; }
+
+/* Apply the theme's target styles to links that use the unlettered Kimura key. */
+.md-typeset .footnote li:has([id="fn:cite-kimura2025"]:target) {
+  color: var(--md-default-fg-color);
+}
+.md-typeset .footnote li:has([id="fn:cite-kimura2025"]:target) .footnote-backref {
+  opacity: 1;
+  transform: translateY(0);
+}
+.md-typeset [id="fnref:cite-kimura2025"]:target + sup > .footnote-ref {
+  outline: auto;
+}

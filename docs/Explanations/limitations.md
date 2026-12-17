@@ -8,7 +8,7 @@ Morrigan is a statistical model of the giant-impact phase, not an N-body integra
 - **Perfect merging.** Collisions always merge the pair. There is no fragmentation, no hit-and-run channel, and no debris, so a body only ever grows: the merged mass is the exact sum of the two, and mass leaves a system only when a body is ejected or falls into the star.
 - **Single impact angle.** One configured impact angle applies to every collision of a run; the model does not draw a distribution of impact geometries.
 - **Linear secular theory.** Eccentricities between events follow the Laplace-Lagrange solution, which is linear in eccentricity and excludes inclination; the model is two-dimensional, and radially overlapping neighbours are simply decoupled from the secular solution.
-- **No dissipation.** There is no gas drag, no tidal damping, and no dynamical friction from a planetesimal population; excitation is removed only by mergers, ejections (Kimura et al. 2025b[^cite-kimura2025b], whether through an eccentricity driven past unity or a scattering that leaves an orbit hyperbolic), and the star-infall cutoff.
+- **No dissipation.** There is no gas drag, no tidal damping, and no dynamical friction from a planetesimal population; excitation is removed only by mergers, ejections (whether through an eccentricity driven past unity, as in Kimura et al. 2025b[^cite-kimura2025b], or a scattering that leaves an orbit hyperbolic), and the star-infall cutoff.
 
 ## Atmospheres
 
