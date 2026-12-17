@@ -54,7 +54,7 @@ over its interval, so **the increments decay with time and the first impact is
 the largest**. The increments are then scaled so they sum to `mass_accreted`
 exactly.
 
-Everything else follows from the pair: radii from the Noack &amp; Lasbleis (2020)
+Everything else follows from the pair: radii from the Noack & Lasbleis (2020)[^cite-noack2020]
 mass-radius scaling, collision velocities from the mutual escape velocity
 combined with an encounter velocity set by `eccentricity`, and the merged orbit
 from conserving linear momentum.
@@ -84,3 +84,5 @@ the schedule is analytical.
   all three modules.
 - [Run PROTEUS with Morrigan](../Tutorials/proteus_minimal.md) for a complete
   configuration file.
+
+[^cite-noack2020]: L. Noack, M. Lasbleis, *[Parameterisations of interior properties of rocky planets: An investigation of planets with Earth-like compositions but variable iron content](https://doi.org/10.1051/0004-6361/202037723)*, Astronomy & Astrophysics, 638, A129, 2020. [SciX](https://scixplorer.org/abs/2020A%26A...638A.129N/abstract).

@@ -50,7 +50,7 @@ Twelve source files under `src/morrigan/`, laid out so that each stage of the ph
 | `orbit_cross_K25.py` | Resolving a crossing into a merger, a scattering or an ejection | physics |
 | `merge_embryo.py` | Merger bookkeeping: masses, orbits, eccentricities | physics |
 | `helper_functions.py` | Kepler period, Hill radius, escape eccentricity, Rayleigh draws | physics |
-| `impact_melt.py` | Bulk mantle melt fraction of a merger (Nakajima et al. 2021) | physics |
+| `impact_melt.py` | Bulk mantle melt fraction of a merger (Nakajima et al. 2021[^cite-nakajima2021]) | physics |
 | `sort_planet.py` | Dead-planet removal and re-sorting | plumbing |
 | `constants.py` | Physical constants and unit conversions | plumbing |
 | `__init__.py` | Public API: `run_system` | plumbing |
@@ -79,3 +79,5 @@ All Monte Carlo draws go through numpy's global random state, seeded once per sy
 SI internally: kg, m, s. The settings file is read in Earth masses, AU, degrees and Gyr, converted once in `driver.py`. The returned records are SI apart from times, which are in years using the model's own 365-day year.
 
 Unit conversions and universal physical constants belong in `constants.py`; one appearing as a literal in a function body instead is a defect. Coefficients fitted to a specific published result are the exception and stay beside the equation they belong to, where the citation can sit with them: the crossing-time fit in `interaction_timescales.py` and the N-body crossing threshold in `crossing_pair.py` both carry their numbers inline for that reason.
+
+[^cite-nakajima2021]: M. Nakajima, G. J. Golabek, K. Wünnemann, D. C. Rubie, C. Burger, H. J. Melosh, S. A. Jacobson, L. Manske, S. D. Hull, *[Scaling laws for the geometry of an impact-induced magma ocean](https://doi.org/10.1016/j.epsl.2021.116983)*, Earth and Planetary Science Letters, 568, 116983, 2021. [SciX](https://scixplorer.org/abs/2021E%26PSL.56816983N/abstract).

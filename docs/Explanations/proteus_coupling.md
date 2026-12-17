@@ -132,7 +132,7 @@ Conventions the schema guarantees:
 - `v_impact` is the speed at first contact, $\sqrt{v_\infty^2 + v_\mathrm{esc}^2}$, the convention the Kegerreis et al. (2020)[^cite-kegerreis2020] erosion law expects, and `v_esc` is the mutual escape speed recomputed from the recorded masses and radii, so the two are exactly consistent.
 - `M_merged_after` is the perfect-merger sum of the two masses. The model sheds nothing, so a consumer applying its own erosion law starts from the unstripped mass.
 - Bodies carry no atmosphere at all, in the record or in the model; masses and radii are bulk values, and the densities are recovered from mass and radius, so each record is exactly self-consistent.
-- `f_melt` is the bulk melt fraction of the post-impact mantle from Nakajima et al. (2021), clipped at 1; `f_melt_raw` is the fit value before the clip, above 1 where the released energy exceeds what melts the whole mantle, and the only melt information left when `f_melt` saturates; `f_melt_sigma` is the 1-sigma of `f_melt_raw`; `dIE` is the internal energy gain; `melt_in_range` and `above_v_cr` flag a merger outside the campaign range or faster than the critical speed (see the [model overview](model.md#mantle-melt-of-a-merger)).
+- `f_melt` is the bulk melt fraction of the post-impact mantle from Nakajima et al. (2021)[^cite-nakajima2021], clipped at 1; `f_melt_raw` is the fit value before the clip, above 1 where the released energy exceeds what melts the whole mantle, and the only melt information left when `f_melt` saturates; `f_melt_sigma` is the 1-sigma of `f_melt_raw`; `dIE` is the internal energy gain; `melt_in_range` and `above_v_cr` flag a merger outside the campaign range or faster than the critical speed (see the [model overview](model.md#mantle-melt-of-a-merger)).
 - Successive records for one body chain: each `M_target_before` equals the previous record's `M_merged_after` to machine precision, since nothing removes mass between impacts.
 
 `out['survivors']` lists each surviving body's id together with its initial and final mass and semi-major axis, so the consumer can select a planet and replay its growth.
@@ -153,4 +153,6 @@ Any change to the record fields, units, or conventions is a breaking interface c
 
 ## References
 
-[^cite-kegerreis2020]: Kegerreis, J.A., Eke, V.R., Catling, D.C., Massey, R.J., Teodoro, L.F.A. & Zahnle, K.J., *[Atmospheric Erosion by Giant Impacts onto Terrestrial Planets: A Scaling Law for any Speed, Angle, Mass, and Density](https://doi.org/10.3847/2041-8213/abb5fb)*, The Astrophysical Journal Letters, 901, L31, 2020.
+[^cite-kegerreis2020]: J. A. Kegerreis, V. R. Eke, D. C. Catling, R. J. Massey, L. F. A. Teodoro, K. J. Zahnle, *[Atmospheric erosion by giant impacts onto terrestrial planets: a scaling law for any speed, angle, mass, and density](https://doi.org/10.3847/2041-8213/abb5fb)*, The Astrophysical Journal Letters, 901, L31, 2020. [SciX](https://scixplorer.org/abs/2020ApJ...901L..31K/abstract).
+
+[^cite-nakajima2021]: M. Nakajima, G. J. Golabek, K. Wünnemann, D. C. Rubie, C. Burger, H. J. Melosh, S. A. Jacobson, L. Manske, S. D. Hull, *[Scaling laws for the geometry of an impact-induced magma ocean](https://doi.org/10.1016/j.epsl.2021.116983)*, Earth and Planetary Science Letters, 568, 116983, 2021. [SciX](https://scixplorer.org/abs/2021E%26PSL.56816983N/abstract).

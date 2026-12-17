@@ -210,7 +210,7 @@ run of its own.
 - **`accretion.impactor_volatiles`** is `match_planet` here, so each impactor
   carries the planet's own formation abundances. `dry` adds rock only.
 - **`accretion.atmloss_module`** is off. Set it to `zephyrus` for the
-  Kegerreis et al. (2020) erosion law, or `constant` with `atmloss_frac`.
+  Kegerreis et al. (2020)[^cite-kegerreis2020] erosion law, or `constant` with `atmloss_frac`.
 - **`interior_energetics.module`** is `dummy` for speed. `aragog` is the
   production choice and the only one that books the re-melt heat into the energy
   budget; `spider` is refused with accretion enabled, because it has no
@@ -223,3 +223,5 @@ run of its own.
 - [Coupling to PROTEUS (explanation)](../Explanations/proteus_coupling.md) for
   what each impact does and why the coupling is built this way.
 - [Run a system standalone](standalone.md) to see the dynamics on their own.
+
+[^cite-kegerreis2020]: J. A. Kegerreis, V. R. Eke, D. C. Catling, R. J. Massey, L. F. A. Teodoro, K. J. Zahnle, *[Atmospheric erosion by giant impacts onto terrestrial planets: a scaling law for any speed, angle, mass, and density](https://doi.org/10.3847/2041-8213/abb5fb)*, The Astrophysical Journal Letters, 901, L31, 2020. [SciX](https://scixplorer.org/abs/2020ApJ...901L..31K/abstract).

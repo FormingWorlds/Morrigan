@@ -1,6 +1,6 @@
 # Limitations
 
-Morrigan is a statistical model of the giant-impact phase, not an N-body integrator. Its approximations are inherited from Kimura et al. (2025)[^cite-kimura2025] and from the choices of this implementation; the ones a user should hold in mind are listed here.
+Morrigan is a statistical model of the giant-impact phase, not an N-body integrator. Its approximations are inherited from <span id="fnref:cite-kimura2025"></span>Kimura et al. (2025a)[^cite-kimura2025a] and from the choices of this implementation; the ones a user should hold in mind are listed here.
 
 ## Dynamical approximations
 
@@ -8,7 +8,7 @@ Morrigan is a statistical model of the giant-impact phase, not an N-body integra
 - **Perfect merging.** Collisions always merge the pair. There is no fragmentation, no hit-and-run channel, and no debris, so a body only ever grows: the merged mass is the exact sum of the two, and mass leaves a system only when a body is ejected or falls into the star.
 - **Single impact angle.** One configured impact angle applies to every collision of a run; the model does not draw a distribution of impact geometries.
 - **Linear secular theory.** Eccentricities between events follow the Laplace-Lagrange solution, which is linear in eccentricity and excludes inclination; the model is two-dimensional, and radially overlapping neighbours are simply decoupled from the secular solution.
-- **No dissipation.** There is no gas drag, no tidal damping, and no dynamical friction from a planetesimal population; excitation is removed only by mergers, ejections[^cite-kimura2025b] (whether through an eccentricity driven past unity or a scattering that leaves an orbit hyperbolic), and the star-infall cutoff.
+- **No dissipation.** There is no gas drag, no tidal damping, and no dynamical friction from a planetesimal population; excitation is removed only by mergers, ejections (Kimura et al. 2025b[^cite-kimura2025b], whether through an eccentricity driven past unity or a scattering that leaves an orbit hyperbolic), and the star-infall cutoff.
 
 ## Atmospheres
 
@@ -29,14 +29,14 @@ Morrigan is a statistical model of the giant-impact phase, not an N-body integra
 
 ## References
 
-[^cite-kimura2025]: Kimura, T., Hoshino, H., Kokubo, E., Matsumoto, Y. & Ikoma, M., *[Semi-analytical Model for the Dynamical Evolution of Planetary Systems via Giant Impacts](https://doi.org/10.3847/1538-4357/ade992)*, The Astrophysical Journal, 989, 109, 2025.
+[^cite-kimura2025a]: T. Kimura, H. Hoshino, E. Kokubo, Y. Matsumoto, M. Ikoma, *[Semi-analytical Model for the Dynamical Evolution of Planetary Systems via Giant Impacts](https://doi.org/10.3847/1538-4357/ade992)*, The Astrophysical Journal, 989, 109, 2025. [SciX](https://scixplorer.org/abs/2025ApJ...989..109K/abstract). <span id="fn:cite-kimura2025"></span>
 
-[^cite-kimura2025b]: Kimura, T., Kokubo, E., Matsumoto, Y., Mordasini, C. & Ikoma, M., *[Semi-analytical model for the dynamical evolution of planetary system II: Application to systems formed by a planet formation model](https://arxiv.org/abs/2507.03906)*, arXiv:2507.03906, 2025.
+[^cite-petit2020]: A. C. Petit, G. Pichierri, M. B. Davies, A. Johansen, *[The path to instability in compact multi-planetary systems](https://doi.org/10.1051/0004-6361/202038764)*, Astronomy & Astrophysics, 641, A176, 2020. [SciX](https://scixplorer.org/abs/2020A%26A...641A.176P/abstract).
 
-[^cite-petit2020]: Petit, A.C., Pichierri, G., Davies, M.B. & Johansen, A., *[The path to instability in compact multi-planetary systems](https://doi.org/10.1051/0004-6361/202038764)*, Astronomy & Astrophysics, 641, A176, 2020.
+[^cite-kimura2025b]: T. Kimura, E. Kokubo, Y. Matsumoto, C. Mordasini, M. Ikoma, *[Semianalytical Model for the Dynamical Evolution of Planetary Systems. II. Application to Systems Formed by a Planet Formation Model](https://doi.org/10.3847/1538-4357/adef15)*, The Astrophysical Journal, 989, 117, 2025. [SciX](https://scixplorer.org/abs/2025ApJ...989..117K/abstract). [arXiv:2507.03906](https://arxiv.org/abs/2507.03906).
 
-[^cite-kegerreis2020]: Kegerreis, J.A., Eke, V.R., Catling, D.C., Massey, R.J., Teodoro, L.F.A. & Zahnle, K.J., *[Atmospheric Erosion by Giant Impacts onto Terrestrial Planets: A Scaling Law for any Speed, Angle, Mass, and Density](https://doi.org/10.3847/2041-8213/abb5fb)*, The Astrophysical Journal Letters, 901, L31, 2020.
+[^cite-kegerreis2020]: J. A. Kegerreis, V. R. Eke, D. C. Catling, R. J. Massey, L. F. A. Teodoro, K. J. Zahnle, *[Atmospheric erosion by giant impacts onto terrestrial planets: a scaling law for any speed, angle, mass, and density](https://doi.org/10.3847/2041-8213/abb5fb)*, The Astrophysical Journal Letters, 901, L31, 2020. [SciX](https://scixplorer.org/abs/2020ApJ...901L..31K/abstract).
 
-[^cite-nakajima2021]: Nakajima, M., Golabek, G.J., Wünnemann, K., Rubie, D.C., Burger, C., Melosh, H.J., Jacobson, S.A., Manske, L. & Hull, S.D., *[Scaling laws for the geometry of an impact-induced magma ocean](https://doi.org/10.1016/j.epsl.2021.116983)*, Earth and Planetary Science Letters, 568, 116983, 2021.
+[^cite-nakajima2021]: M. Nakajima, G. J. Golabek, K. Wünnemann, D. C. Rubie, C. Burger, H. J. Melosh, S. A. Jacobson, L. Manske, S. D. Hull, *[Scaling laws for the geometry of an impact-induced magma ocean](https://doi.org/10.1016/j.epsl.2021.116983)*, Earth and Planetary Science Letters, 568, 116983, 2021. [SciX](https://scixplorer.org/abs/2021E%26PSL.56816983N/abstract).
 
-[^cite-genda2012]: Genda, H., Kokubo, E. & Ida, S., *Merging criteria for giant impacts of protoplanets*, The Astrophysical Journal, 744, 137, 2012.
+[^cite-genda2012]: H. Genda, E. Kokubo, S. Ida, *[Merging Criteria for Giant Impacts of Protoplanets](https://doi.org/10.1088/0004-637x/744/2/137)*, The Astrophysical Journal, 744, 137, 2012. [SciX](https://scixplorer.org/abs/2012ApJ...744..137G/abstract).
